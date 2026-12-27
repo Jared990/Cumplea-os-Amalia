@@ -1,0 +1,12 @@
+COLOCA AQUÍ LAS 6 CANCIONES
+
+Los nombres deben ser exactamente estos (respetando mayúsculas, espacios y acentos):
+
+1. HUMBE - Te Lo Prometo.mp3
+2. COYOTE THEORY - This Side Of Paradise.mp3
+3. DAMIANO DAVID - The First Time.mp3
+4. MORAT - A Dónde Vamos.mp3
+5. DAMIANO DAVID - Angel.mp3
+6. NEOMAI - Luces De Akira.mp3
+
+Después de copiarlas, abre index.html o preview.html y toca una portada.
