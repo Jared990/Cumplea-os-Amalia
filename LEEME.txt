@@ -1,0 +1,38 @@
+AMALIA · PÁGINA DE CUMPLEAÑOS
+=============================
+
+ARCHIVOS
+- index.html      Página final (doble clic para abrir).
+- preview.html    Igual, pero con todas las etapas desbloqueadas para probar.
+- styles.css      Diseño de la página.
+- script.js       Textos, fecha y configuración.
+- covers/         Portadas de las canciones.
+- musica/         Carpeta donde van tus canciones.
+
+CÓMO PONER LAS CANCIONES
+1. Copia tus 6 archivos dentro de la carpeta musica/.
+2. Deben tener exactamente estos nombres:
+
+   HUMBE - Te Lo Prometo.mp3
+   COYOTE THEORY - This Side Of Paradise.mp3
+   DAMIANO DAVID - The First Time.mp3
+   MORAT - A Dónde Vamos.mp3
+   DAMIANO DAVID - Angel.mp3
+   NEOMAI - Luces De Akira.mp3
+
+3. Abre index.html con doble clic en Chrome, Edge o Firefox.
+4. Entra a "Elige una de nuestras canciones" y toca una portada.
+
+No hay que editar código ni cargar archivos desde la página: el reproductor
+busca automáticamente esos nombres dentro de la carpeta musica/.
+
+TEXTOS
+- La carta completa está en index.html (etapa 4).
+- El mensaje de la etapa 5 es MSG6, al inicio de script.js.
+- El mensaje de la etapa 6 es MSG7, al inicio de script.js.
+
+FECHA DE DESBLOQUEO
+Al inicio de script.js:
+const TARGET = new Date(2026, 11, 27, 0, 0, 0, 0);
+El mes 11 es diciembre (en JavaScript los meses empiezan en 0).
+Para probar sin esperar la fecha, abre preview.html.
